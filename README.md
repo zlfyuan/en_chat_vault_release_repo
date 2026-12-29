@@ -1,11 +1,21 @@
-# ChatVault — Official Releases & Issue Tracker
+# ChatVault — Official Releases, MCP Server & Guides
 
 **Every conversation while you code, kept on your own device.**
 
 🌐 **Website**: [English](https://chatvault.luochajie.com/en/) · [简体中文](https://chatvault.luochajie.com/) · [日本語](https://chatvault.luochajie.com/ja/) · [한국어](https://chatvault.luochajie.com/ko/)  
 📦 **Latest Downloads**: [GitHub Releases](https://github.com/zlfyuan/en_chat_vault_release_repo/releases/latest) · [Downloads Page](https://chatvault.luochajie.com/en/releases/)
 
-> This repository hosts official binary releases, `SHA256SUMS.txt` checksums, `chatvault-mcp` setup documentation, and public bug reports / feature requests for **ChatVault**.
+> This repository hosts official binary releases, `SHA256SUMS.txt` checksums, Homebrew Cask metadata, `chatvault-mcp` setup documentation, engineering guides, and public bug reports / feature requests for **ChatVault**.
+
+---
+
+## Quick Install (macOS Homebrew)
+
+```bash
+brew install --cask zlfyuan/tap/chatvault
+```
+
+*(Installs `ChatVault.app` into `/Applications` and links `chatvault-mcp` into your `PATH`. Windows `.exe`/`.msi`, Linux `.AppImage`/`.deb`/`.rpm`, Android `.apk`, and the Chromium Browser Companion Extension `.zip` are available under [Releases](https://github.com/zlfyuan/en_chat_vault_release_repo/releases/latest).)*
 
 ---
 
@@ -25,7 +35,7 @@ The `chatvault-mcp` binary ships bundled inside ChatVault Desktop (`Settings →
 Manual stdio configuration example:
 
 ```bash
-# Claude Code
+# Claude Code (via Homebrew PATH or bundled app binary)
 claude mcp add chatvault -- /Applications/ChatVault.app/Contents/MacOS/chatvault-mcp --redact-secrets
 ```
 
@@ -46,6 +56,14 @@ claude mcp add chatvault -- /Applications/ChatVault.app/Contents/MacOS/chatvault
 - `vault_list_conversations` — Filter recent threads by source, tag, or project
 - `vault_get_conversation_outline` — Progressive-disclosure prompt outline for long sessions
 - `vault_get_conversation` — Windowed message retrieval with `max_chars` budget control
+
+---
+
+## Guides & Workflows
+
+- [Where Does Claude Code Store Conversation History? (`~/.claude/projects` JSONL Guide)](./docs/where-claude-code-stores-chat-history.md)
+- [How to Share Long-Term Memory Between Claude Code, Codex CLI, and Cursor Locally via MCP](./docs/share-memory-between-claude-code-codex-and-cursor-mcp.md)
+- [How to Bulk Export and Search ChatGPT, Claude, DeepSeek, Qwen & Kimi Chat History Offline](./docs/offline-search-chatgpt-claude-qwen-kimi-exports-sqlite-fts5.md)
 
 ---
 
