@@ -57,6 +57,9 @@ claude mcp add chatvault -- /Applications/ChatVault.app/Contents/MacOS/chatvault
 - `vault_get_conversation_outline` — Progressive-disclosure prompt outline for long sessions
 - `vault_get_conversation` — Windowed message retrieval with `max_chars` budget control
 
+### Glama MCP Directory & Inspector
+You can browse `chatvault-mcp`'s tool schemas and quality score on the [Glama MCP Directory](https://glama.ai/mcp/servers/zlfyuan/en_chat_vault_release_repo), or test MCP frames interactively with [MCP Inspector](https://glama.ai/mcp/inspector).
+
 ---
 
 ## Guides & Workflows
