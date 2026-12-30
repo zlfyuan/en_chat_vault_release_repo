@@ -26,7 +26,7 @@ Three platforms offer built-in full-account archive downloads:
 
 For platforms that lack an official full-history download, **ChatVault Companion** (a free Manifest V3 extension for Chrome, Edge, Brave, and Arc) captures full threads locally inside your browser:
 
-1. Download `chatvault-extension-v0.1.0.zip` from [ChatVault Downloads](https://chatvault.luochajie.com/en/releases/#extension) (or [GitHub Releases](https://github.com/zlfyuan/en_chat_vault_release_repo/releases/latest)) and load it unpacked in `chrome://extensions` (*Developer mode → Load unpacked*).
+1. Install **ChatVault Companion** from the [Chrome Web Store](https://chromewebstore.google.com/detail/dppeaflblcjflioeaadockldjlmhnaoo). For offline or developer-mode loading, download `chatvault-extension-v0.1.0.zip` from [ChatVault Downloads](https://chatvault.luochajie.com/en/releases/#extension) (or [GitHub Releases](https://github.com/zlfyuan/en_chat_vault_release_repo/releases/latest)) and load it unpacked in `chrome://extensions` (*Developer mode → Load unpacked*).
 2. Open a signed-in tab on **Qwen (`chat.qwen.ai`)**, **Z.ai (`chat.z.ai`)**, **Kimi (`www.kimi.com`)**, or **Doubao (`www.doubao.com`)**.
 3. Click the **ChatVault Companion** toolbar icon:
    - Choose **Export Current Chat (ZIP)** for a single thread, or

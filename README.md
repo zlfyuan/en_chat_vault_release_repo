@@ -15,7 +15,7 @@
 brew install --cask zlfyuan/tap/chatvault
 ```
 
-*(Installs `ChatVault.app` into `/Applications` and links `chatvault-mcp` into your `PATH`. Windows `.exe`/`.msi`, Linux `.AppImage`/`.deb`/`.rpm`, Android `.apk`, and the Chromium Browser Companion Extension `.zip` are available under [Releases](https://github.com/zlfyuan/en_chat_vault_release_repo/releases/latest).)*
+*(Installs `ChatVault.app` into `/Applications` and links `chatvault-mcp` into your `PATH`. Windows `.exe`/`.msi`, Linux `.AppImage`/`.deb`/`.rpm`, and Android `.apk` are available under [Releases](https://github.com/zlfyuan/en_chat_vault_release_repo/releases/latest). Install the Chromium Browser Companion from the [Chrome Web Store](https://chromewebstore.google.com/detail/dppeaflblcjflioeaadockldjlmhnaoo); an offline `.zip` remains in Releases for Edge and unpacked loading.)*
 
 ---
 
