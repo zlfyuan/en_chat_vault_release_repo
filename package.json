@@ -6,7 +6,7 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "chatvault-mcp": "./bin/chatvault-mcp.mjs"
+    "chatvault-mcp": "bin/chatvault-mcp.mjs"
   },
   "files": [
     "bin/chatvault-mcp.mjs",
@@ -22,7 +22,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/zlfyuan/en_chat_vault_release_repo.git"
+    "url": "git+https://github.com/zlfyuan/en_chat_vault_release_repo.git"
   },
   "homepage": "https://chatvault.luochajie.com/en/",
   "bugs": {
