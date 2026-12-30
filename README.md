@@ -63,10 +63,11 @@ claude mcp add chatvault -- npx -y chatvault-mcp --redact-secrets
 **3 MCP Resources:** `chatvault://stats`, `chatvault://conversations/recent`, `chatvault://conversation/{id}`.
 
 ### License Scope
-The `chatvault-mcp` Node.js launcher (`bin/chatvault-mcp.mjs`), registry manifests (`server.json`, `glama.json`), Homebrew Cask formula, and guides in this repository are **MIT-licensed** (see [`LICENSE`](./LICENSE)). Prebuilt ChatVault desktop, mobile, browser extension, and native Rust engine binaries distributed in GitHub Releases are proprietary software (free desktop core + optional one-time Desktop Pro license).
+The `chatvault-mcp` Node.js launcher (`bin/chatvault-mcp.mjs`), registry manifest (`server.json`), Homebrew Cask formula, and guides in this repository are **MIT-licensed** (see [`LICENSE`](./LICENSE)). Prebuilt ChatVault desktop, mobile, browser extension, and native Rust engine binaries distributed in GitHub Releases are proprietary software (free desktop core + optional one-time Desktop Pro license).
 
-### Glama MCP Directory & Inspector
-You can browse `chatvault-mcp`'s tool schemas and quality score on the [Glama MCP Directory](https://glama.ai/mcp/servers/zlfyuan/en_chat_vault_release_repo), or test MCP frames interactively with [MCP Inspector](https://glama.ai/mcp/inspector).
+### Official MCP Registry & npm
+- **Official MCP Registry**: `io.github.zlfyuan/chatvault`
+- **npm**: [`chatvault-mcp`](https://www.npmjs.com/package/chatvault-mcp) (`npx -y chatvault-mcp --redact-secrets`)
 
 ---
 
