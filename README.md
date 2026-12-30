@@ -1,4 +1,6 @@
 # ChatVault — Official Releases, MCP Server & Guides
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zlfyuan-en-chat-vault-release-repo-f18fff25/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zlfyuan-en-chat-vault-release-repo-f18fff25)
+
 
 **Every conversation while you code, kept on your own device.**
 
