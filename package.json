@@ -1,0 +1,47 @@
+{
+  "name": "chatvault-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.zlfyuan/chatvault",
+  "description": "Local-first SQLite FTS5 archive & stdio MCP memory server across 26 AI chat tools (ChatVault launcher).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "chatvault-mcp": "./bin/chatvault-mcp.mjs"
+  },
+  "files": [
+    "bin/chatvault-mcp.mjs",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "scripts": {
+    "test": "node --test test/launcher.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zlfyuan/en_chat_vault_release_repo.git"
+  },
+  "homepage": "https://chatvault.luochajie.com/en/",
+  "bugs": {
+    "url": "https://github.com/zlfyuan/en_chat_vault_release_repo/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "chatvault",
+    "claude-code",
+    "codex",
+    "cursor",
+    "sqlite",
+    "fts5",
+    "memory",
+    "ai-chat-history"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  }
+}

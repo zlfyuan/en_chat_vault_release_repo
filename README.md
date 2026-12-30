@@ -30,32 +30,40 @@ brew install --cask zlfyuan/tap/chatvault
 
 ## Local MCP Setup (`chatvault-mcp`)
 
-The `chatvault-mcp` binary ships bundled inside ChatVault Desktop (`Settings → AI Clients (MCP)` offers 1-click setup for Claude Code, Codex CLI, Cursor, Antigravity, and Gemini CLI).
-
-Manual stdio configuration example:
+You can connect via `npx -y chatvault-mcp` (MIT launcher wrapper, Official MCP Registry ID: `io.github.zlfyuan/chatvault`), or point directly to the native binary bundled inside ChatVault Desktop (`Settings → AI Clients (MCP)` offers 1-click setup for Claude Code, Codex CLI, Cursor, Antigravity, and Gemini CLI).
 
 ```bash
-# Claude Code (via Homebrew PATH or bundled app binary)
-claude mcp add chatvault -- /Applications/ChatVault.app/Contents/MacOS/chatvault-mcp --redact-secrets
+# Claude Code (via npx launcher — auto-locates native ChatVault binary)
+claude mcp add chatvault -- npx -y chatvault-mcp --redact-secrets
 ```
 
 ```json
 {
   "mcpServers": {
     "chatvault": {
-      "command": "/Applications/ChatVault.app/Contents/MacOS/chatvault-mcp",
-      "args": ["--redact-secrets"]
+      "command": "npx",
+      "args": ["-y", "chatvault-mcp", "--redact-secrets"]
     }
   }
 }
 ```
 
-### Exposed Read-Only MCP Tools
+### Exposed MCP Tools & Resources
+**5 Read-Only Tools (default, concurrent read-only SQLite access):**
 - `vault_stats` — Archive overview across platforms and projects
 - `vault_search` — Sub-15ms CJK & English FTS5 search with project/date filters
 - `vault_list_conversations` — Filter recent threads by source, tag, or project
 - `vault_get_conversation_outline` — Progressive-disclosure prompt outline for long sessions
 - `vault_get_conversation` — Windowed message retrieval with `max_chars` budget control
+
+**2 Opt-In Write Tools (only exposed with `--allow-write`):**
+- `vault_scan` — Trigger incremental local CLI log import
+- `vault_update_meta` — Update custom title, summary, tags, and pinned state
+
+**3 MCP Resources:** `chatvault://stats`, `chatvault://conversations/recent`, `chatvault://conversation/{id}`.
+
+### License Scope
+The `chatvault-mcp` Node.js launcher (`bin/chatvault-mcp.mjs`), registry manifests (`server.json`, `glama.json`), Homebrew Cask formula, and guides in this repository are **MIT-licensed** (see [`LICENSE`](./LICENSE)). Prebuilt ChatVault desktop, mobile, browser extension, and native Rust engine binaries distributed in GitHub Releases are proprietary software (free desktop core + optional one-time Desktop Pro license).
 
 ### Glama MCP Directory & Inspector
 You can browse `chatvault-mcp`'s tool schemas and quality score on the [Glama MCP Directory](https://glama.ai/mcp/servers/zlfyuan/en_chat_vault_release_repo), or test MCP frames interactively with [MCP Inspector](https://glama.ai/mcp/inspector).

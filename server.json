@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zlfyuan/chatvault",
+  "title": "ChatVault",
+  "description": "Local-first SQLite FTS5 archive & stdio MCP memory server across 26 AI chat tools.",
+  "websiteUrl": "https://chatvault.luochajie.com/en/",
+  "repository": {
+    "url": "https://github.com/zlfyuan/en_chat_vault_release_repo",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "chatvault-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--redact-secrets",
+          "description": "Redact common API keys and tokens from tool and resource outputs",
+          "isRequired": false
+        },
+        {
+          "type": "named",
+          "name": "--allow-write",
+          "description": "Enable write tools (vault_scan and vault_update_meta). Read-only by default.",
+          "isRequired": false
+        },
+        {
+          "type": "named",
+          "name": "--db",
+          "description": "Optional path to vault.db (defaults to ChatVault desktop database)",
+          "format": "filepath",
+          "isRequired": false
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "CHATVAULT_DB",
+          "description": "Optional path to vault.db (overrides default desktop database location)",
+          "format": "filepath",
+          "isRequired": false
+        },
+        {
+          "name": "CHATVAULT_MCP_BIN",
+          "description": "Optional explicit path to the native chatvault-mcp binary",
+          "format": "filepath",
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
